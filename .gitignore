@@ -1,0 +1,38 @@
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+/.gradle/
+/build/
+
+# Eclipse
+/.classpath
+/.project
+/.settings/
+
+# IntelliJ
+/.idea/
+/*.iml
+/out/
+
+# VSCode
+/.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+logs/
+*.log
+*.tmp
+*.swp
+
+# Application files
+application-*.yml
+application-*.properties
+
+# Credential / local files (ensure nothing sensitive)
+secret.properties
+.env
